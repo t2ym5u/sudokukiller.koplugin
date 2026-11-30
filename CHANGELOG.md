@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.10.4] - 2026-11-30
+
+### Changed
+- Picks up sudoku-common 1.14.0: cell constraints and pair rules for the new
+  sudoku variants, and a way for each game to name its own rule in hints. No
+  change to this game.
+
 ## [1.10.3] - 2026-11-26
 
 ### Changed
