@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.11.1] - 2026-12-09
+
+### Changed
+- Picks up sudoku-common 1.16.0: on small cells (16×16, and 12×12 on a
+  6-inch reader) a zoom shows part of the grid magnified; board refreshes go
+  through the screen.
+
 ## [1.11.0] - 2026-12-09
 
 ### Added
