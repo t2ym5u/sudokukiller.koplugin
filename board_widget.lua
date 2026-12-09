@@ -28,8 +28,9 @@ local CAGE_BORDER_COLOR = Blitbuffer.COLOR_GRAY_E
 
 -- Size.line.thin is 1 px on a Kobo Aura, and a 1 px line all but vanishes on
 -- e-ink: every grid line is at least 2 px, the outer border at least 3 px.
-local LINE_W   = math.max(2, Size.line.thin)
-local BORDER_W = math.max(3, Size.line.thick)
+-- Doubled by the Display setting's thick grid lines (game_display.lua).
+local BASE_LINE_W   = math.max(2, Size.line.thin)
+local BASE_BORDER_W = math.max(3, Size.line.thick)
 
 -- ---------------------------------------------------------------------------
 -- KillerSudokuBoardWidget
@@ -74,6 +75,9 @@ function KillerSudokuBoardWidget:init()
 end
 
 function KillerSudokuBoardWidget:paintTo(bb, x, y)
+    local GameDisplay = require("game_display")
+    local LINE_W   = GameDisplay.lineWidth(BASE_LINE_W)
+    local BORDER_W = GameDisplay.lineWidth(BASE_BORDER_W)
     if not self.board then return end
     local n        = self.n
     local box_rows = self.box_rows

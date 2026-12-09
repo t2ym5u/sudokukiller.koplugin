@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.11.0] - 2026-12-09
+
+### Added
+- Thick grid lines from the shared Display setting (title-bar menu →
+  Display) also thicken this board's grid, box and cage lines.
+
+### Changed
+- Picks up sudoku-common 1.15.0: Records (puzzles solved, best times,
+  streaks), Daily Challenge solves counted, and the shared Display setting.
+
+
 ## [1.10.4] - 2026-11-30
 
 ### Changed
